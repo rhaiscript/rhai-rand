@@ -182,8 +182,10 @@ pub mod rand_functions {
     pub fn rand_float() -> FLOAT {
         rand::random()
     }
-    /// Generate a random floating-point number within an exclusive range.
+    /// Generate a random floating-point number within the inclusive range `start..=end`.
     /// Requires the `float` feature.
+    ///
+    /// Returns an error if `start >= end`.
     ///
     /// ### Example
     ///
